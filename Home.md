@@ -1,5 +1,7 @@
 Here is a TODO list as of 11 august.
+
 Please, make a note near every TODO if you are working on it, or the TODO is done.
+
 Most important
 =============
 -Summary page
