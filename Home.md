@@ -23,3 +23,5 @@ Misc
 -Usability of the toolbar on the sequence table.
 
 -Make less white space on the top of the page.
+
+-Change colors in hist tree.
