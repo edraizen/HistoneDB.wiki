@@ -4,13 +4,10 @@ Please, make a note near every TODO if you are working on it, or the TODO is don
 
 Most important
 =============
--Summary page
-
--Add combined alignments for variants
-
--Sequence LOGO and the MSA page
-
--Add variant features
+- Summary page
+- Add combined alignments for variants
+- Sequence LOGO and the MSA page
+- Add variant features
 
 -Add canonical for every variant.
 
