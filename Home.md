@@ -22,8 +22,12 @@ Most important
 
 - Check/modify variant descriptions where lacking.
 
+-Check why H2A Zea maize is classified as unknown.
+
 Misc
 ============
+- For "Predicted seqs" - give explanation, how they were obtained.
+
 -Usability of the toolbar on the sequence table.
 
 -Make less white space on the top of the page.
