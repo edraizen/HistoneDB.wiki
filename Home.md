@@ -8,27 +8,17 @@ Most important
 - Add combined alignments for variants
 - Sequence LOGO and the MSA page
 - Add variant features
-
--Add canonical for every variant.
-
--Make canonical to automatically be retrieved upon click.
-
--Add hyperlink to GIs
-
+- Add canonical for every variant.
+- Make canonical to automatically be retrieved upon click.
+- Add hyperlink to GIs
 - Check all H1s.
-
 - Check/modify variant descriptions where lacking.
-
--Check why H2A Zea maize is classified as unknown.
+- Check why H2A Zea maize is classified as unknown.
 
 Misc
 ============
 - For "Predicted seqs" - give explanation, how they were obtained.
-
--Usability of the toolbar on the sequence table.
-
--Make less white space on the top of the page.
-
--On tree do not display name, if does not fit in space.
-
--Change colors in hist tree. - FIXED
+- Usability of the toolbar on the sequence table.
+- Make less white space on the top of the page.
+- On tree do not display name, if does not fit in space.
+- Change colors in hist tree. - FIXED
