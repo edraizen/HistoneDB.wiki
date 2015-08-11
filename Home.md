@@ -18,6 +18,10 @@ Most important
 
 -Add hyperlink to GIs
 
+- Check all H1s.
+
+- Check/modify variant descriptions where lacking.
+
 Misc
 ============
 -Usability of the toolbar on the sequence table.
