@@ -14,6 +14,7 @@ Most important
 - Check all H1s.
 - Check/modify variant descriptions where lacking.
 - Check why H2A Zea maize is classified as unknown.
+- Update help
 
 Misc
 ============
