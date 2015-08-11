@@ -28,4 +28,6 @@ Misc
 
 -Make less white space on the top of the page.
 
+-On tree do not display name, if does not fit in space.
+
 -Change colors in hist tree. - FIXED
