@@ -24,4 +24,4 @@ Misc
 
 -Make less white space on the top of the page.
 
--Change colors in hist tree.
+-Change colors in hist tree. - FIXED
