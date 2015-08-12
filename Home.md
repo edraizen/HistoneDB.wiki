@@ -4,7 +4,7 @@ Please, make a note near every TODO if you are working on it, or the TODO is don
 
 Most important
 =============
-- Summary page - ALEXEY WOKING ON THAT
+- Summary page - DONE, some design polishing might be needed.
 - Add combined alignments for variants
 - Sequence LOGO and the MSA page
 - Add variant features
@@ -21,5 +21,5 @@ Misc
 - For "Predicted seqs" - give explanation, how they were obtained.
 - Usability of the toolbar on the sequence table.
 - Make less white space on the top of the page.
-- On tree do not display name, if does not fit in space.
+- On tree do not display name, if does not fit in space. - ALEXEY WORKING
 - Change colors in hist tree. - FIXED
