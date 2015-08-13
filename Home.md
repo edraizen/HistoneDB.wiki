@@ -19,7 +19,7 @@ Most important
 Misc
 ============
 - For "Predicted seqs" - give explanation, how they were obtained.
-- Usability of the toolbar on the sequence table.
-- Make less white space on the top of the page.
+- Usability of the toolbar on the sequence table. 
+- Make less white space on the top of the page. - FIXED
 - On tree do not display name, if does not fit in space. - FIXED
 - Change colors in hist tree. - FIXED
