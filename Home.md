@@ -10,8 +10,8 @@ Most important
 - Add variant features
 - Add canonical for every variant.
 - Make canonical to automatically be retrieved upon click.
-- Add hyperlink to GIs
-- Check all H1s.
+- Add hyperlink to GIs - DONE
+- Check all H1s. - Checked there is only only 1 Ubiquitin ligase
 - Check/modify variant descriptions where lacking.
 - Check why H2A Zea maize is classified as unknown.
 - Update help
