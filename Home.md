@@ -24,11 +24,14 @@ click "Curated sequences" tab
 
 Data related
 -----------
+- Check/modify variant and canonical descriptions where lacking.
+Modify these files
+https://github.com/edraizen/HistoneDB/blob/master/static/browse/info/variants.json
+https://github.com/edraizen/HistoneDB/blob/master/static/browse/info/types.json
 - Add canonical histone for every organism having a variant.
 - Construct seed msa  for histone types from all variants - 1 day
 - Mine variant features data (software part not ready yet)
 - Check all H1s. - some have only 1 sequence, write their description. (Checked there is only only 1 Ubiquitin ligase)
-- Check/modify variant and canonical descriptions where lacking.
 - Update help
 
 Software related
