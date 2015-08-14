@@ -10,7 +10,7 @@ Data related
 - Construct seed msa  for histone types from all variants - 1 day
 - Mine variant features data (software part not ready yet)
 - Add canonical histone for every variant.
-- Check all H1s. - some have only 1 sequence, write there description. (Checked there is only only 1 Ubiquitin ligase)
+- Check all H1s. - some have only 1 sequence, write their description. (Checked there is only only 1 Ubiquitin ligase)
 - Check/modify variant and canonical descriptions where lacking.
 - Update help
 
