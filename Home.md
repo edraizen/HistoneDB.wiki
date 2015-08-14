@@ -5,6 +5,9 @@ Please, make a note near every TODO if you are working on it, or the TODO is don
 TODOs
 =====
 
+What's ready for testing
+------
+
 Data related
 -----------
 - Construct seed msa  for histone types from all variants - 1 day
