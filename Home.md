@@ -8,12 +8,19 @@ TODOs
 What's ready for testing
 ------
 
-Summary pages of histone types:
+Summary tabs of histone types:
 http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H2A/
 http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H2B/
 http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H3/
 http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H4/
 http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H1/
+
+Description at summary pages of variants, pages like
+http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H2A/variant/H2A.Z/
+
+Sequence previews at Curated sequences tabs
+http://mwebdev2.ncbi.nlm.nih.gov/projects/histonedb/index-current.fcgi/type/H3/
+click "Curated sequences" tab
 
 Data related
 -----------
