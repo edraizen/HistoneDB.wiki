@@ -1,25 +1,37 @@
-Here is a TODO list as of 11 august.
+Here is a TODO list as of 14 august.
 
 Please, make a note near every TODO if you are working on it, or the TODO is done.
 
-Most important
-=============
-- Summary page - DONE, some design polishing might be needed.
-- Add combined alignments for variants
-- Sequence LOGO and the MSA page
-- Add variant features
-- Add canonical for every variant.
-- Make canonical to automatically be retrieved upon click.
-- Add hyperlink to GIs - DONE
-- Check all H1s. - Checked there is only only 1 Ubiquitin ligase
-- Check/modify variant descriptions where lacking.
-- Check why H2A Zea maize is classified as unknown.
+TODOs
+=====
+
+Data related
+-----------
+- Construct seed msa  for histone types from all variants - 1 day
+- Mine variant features data (software part not ready yet)
+- Add canonical histone for every variant.
+- Check all H1s. - some have only 1 sequence, write there description. (Checked there is only only 1 Ubiquitin ligase)
+- Check/modify variant and canonical descriptions where lacking.
 - Update help
 
-Misc
-============
-- For "Predicted seqs" - give explanation, how they were obtained.
-- Usability of the toolbar on the sequence table. 
-- Make less white space on the top of the page. - FIXED
-- On tree do not display name, if does not fit in space. - FIXED
-- Change colors in hist tree. - FIXED
+Software related
+----------
+- Add variant features functionality - 2 days
+- Construct variant features sets for histones, add the functionality to summary page and msa annotations - 5 days 
+- Fix Filters -1 day
+- Fix MSA view - 1 day
+- Fix Basket - 1 day
+- Fix analyze seqs - 1 day
+
+- extract subsets from these MSAs instead of running muscle every time - 1 day
+
+Bugs
+------------
+- Check why H2A Zea maize is classified as unknown.
+
+
+On curated seqs page:
+
+Current estimated time to completion
+========
+16 days
