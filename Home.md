@@ -30,7 +30,6 @@ Bugs
 - Check why H2A Zea maize is classified as unknown.
 
 
-On curated seqs page:
 
 Current estimated time to completion
 ========
