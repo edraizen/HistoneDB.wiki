@@ -25,7 +25,7 @@ click "Curated sequences" tab
 Data related
 -----------
 - Check/modify variant and canonical descriptions where lacking.
-Modify these files
+To do it modify these files
 https://github.com/edraizen/HistoneDB/blob/master/static/browse/info/variants.json
 https://github.com/edraizen/HistoneDB/blob/master/static/browse/info/types.json
 - Add canonical histone for every organism having a variant.
