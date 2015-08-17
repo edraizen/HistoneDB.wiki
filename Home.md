@@ -41,7 +41,11 @@ https://github.com/edraizen/HistoneDB/tree/master/static/browse/seeds
 
 Software related
 ----------
-- Add variant features functionality - 2 days
+- Add variant features functionality - 2 days - FIXED
+    - Add features to https://github.com/edraizen/HistoneDB/blob/master/static/browse/info/features.json, following that format
+    - Wrote a parser for that format and adds to a new Feature model
+    - hist_ss has a new function called get_variant_features that takes in a Sequence model object and returns the dictionary of position based on the variant
+    - Will test once we add variants using that format 
 - Construct variant features sets for histones, add the functionality to summary page and msa annotations - 5 days 
 - Fix Filters - 1 day
     - still some strange errors
