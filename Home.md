@@ -36,6 +36,7 @@ To do it, modify H1.fasta, H3.fasta and so on in this dir
 https://github.com/edraizen/HistoneDB/tree/master/static/browse/seeds
 - Mine variant features data (software part not ready yet)
 - Check all H1s. - some have only 1 sequence, write their description. (Checked there is only only 1 Ubiquitin ligase)
+    - They all have at least 2 sequences now
 - Update help
 
 Software related
