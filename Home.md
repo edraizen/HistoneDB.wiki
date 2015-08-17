@@ -42,11 +42,13 @@ Software related
 ----------
 - Add variant features functionality - 2 days
 - Construct variant features sets for histones, add the functionality to summary page and msa annotations - 5 days 
-- Fix Filters -1 day
+- Fix Filters - 1 day
+    - What errors are you getting?
 - Fix MSA view - 1 day
 - Fix Basket - 1 day
+    - This seems to be because query's extend function is not behaving as expected in [sequences.html](https://github.com/edraizen/HistoneDB/blob/master/templates/sequences.html#L119)
 - Fix analyze seqs - 1 day
-
+    
 - extract subsets from these MSAs instead of running muscle every time - 1 day
 
 Bugs
