@@ -48,6 +48,7 @@ Software related
 - Fix MSA view - 1 day
     - Logo now displays
     - The next step is to figure out which sequence should have the features. The BioJS has the bug where features have to be displayed underneath a sequence, not on top of the the msa for all sequences. I got around this by adding the canonical on top and adding the features to it. Should it be added back at least on the popup page?
+    - What about getting rid of the modal and putting it below the table or on a new page?
 - Fix Basket - 1 day - FIXED
 - Fix analyze seqs - 1 day - FIXED
     - MSA now works, what else do you think would be useful on that page?
