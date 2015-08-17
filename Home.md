@@ -46,8 +46,9 @@ Software related
     - What errors are you getting?
 - Fix MSA view - 1 day
 - Fix Basket - 1 day - FIXED
-- Fix analyze seqs - 1 day
-    - Need to fix MSA, everything else works?
+- Fix analyze seqs - 1 day - FIXED
+    - MSA now works, what else do you think would be useful on that page?
+    I also cannot reproduce the csrf error.
 - extract subsets from these MSAs instead of running muscle every time - 1 day
 
 Bugs
