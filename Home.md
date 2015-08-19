@@ -44,9 +44,11 @@ Software related
 - Construct variant features sets for histones, add the functionality to summary page and msa annotations - 5 days 
 - Fix Filters - 1 day
     - still some strange errors
-- Fix MSA view - 1 day
-    - Get rid of the modal and putting it below the table
 - extract subsets from these MSAs instead of running muscle every time - 1 day
+
+- Fix MSA view - 1 day - FIXED
+    - Get rid of the modal and putting it below the table - FIXED
+        - What should we do about the info text/export button?
 
 - Add variant features functionality - 2 days - FIXED
 - Fix Basket - 1 day - FIXED
