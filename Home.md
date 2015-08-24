@@ -34,26 +34,34 @@ https://github.com/edraizen/HistoneDB/tree/master/static/browse/seeds
 - Construct seed msa  for histone types from all variants - 1 day
 To do it, modify H1.fasta, H3.fasta and so on in this dir
 https://github.com/edraizen/HistoneDB/tree/master/static/browse/seeds
-- Mine variant features data (software part not ready yet)
+- Mine variant features data:
+    - Still need:
+        - H2A.L
+        - H2A.M
+        - H2B.1
+        - H2B.W
+        - H2B.Z
+        - H3.1
+        - H3.2
+        - H3.3
+        - H3.Y
+        - H1s?
 - Check all H1s. - some have only 1 sequence, write their description. (Checked there is only only 1 Ubiquitin ligase)
     - They all have at least 2 sequences now
 - Update help
 
 Software related
 ----------
-- Construct variant features sets for histones, add the functionality to summary page and msa annotations - 5 days 
 - Fix Filters - 1 day
     - still some strange errors
+    - Are they still happening?
 - extract subsets from these MSAs instead of running muscle every time - 1 day
 
+- Construct variant features sets for histones, add the functionality to summary page and msa annotations - FIXED
 - Fix MSA view - 1 day - FIXED
-    - Get rid of the modal and putting it below the table - FIXED
-        - What should we do about the info text/export button?
-
 - Add variant features functionality - 2 days - FIXED
 - Fix Basket - 1 day - FIXED
 - Fix analyze seqs - 1 day - FIXED
-
 
 Bugs
 ------------
